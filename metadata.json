@@ -1,0 +1,6 @@
+{
+  "name": "Predictive analysis (battery life)",
+  "description": "An AI-powered assistant that analyzes battery usage patterns to predict battery health, remaining useful life, and provide personalized tips to extend battery life.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
